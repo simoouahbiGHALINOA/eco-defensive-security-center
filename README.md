@@ -1,5 +1,7 @@
-# Kedasha Kerr
+# ECO-SYS Defensive Security Center
 
-![ Kedasha Kerr ](https://github.com/LadyKerr.png?size=200)
+**Domain:** Defensive cybersecurity
 
-GitHub profile: https://github.com/LadyKerr
+**Project concept:** Support secure development, asset visibility, access controls, policy checks, privacy, and incident readiness.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
