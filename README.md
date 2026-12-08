@@ -1,2 +1,5 @@
-# Stars-LadyKerr
-GitHub Stars profile: Kedasha Kerr (@LadyKerr)
+# Kedasha Kerr
+
+![ Kedasha Kerr ](https://github.com/LadyKerr.png?size=200)
+
+GitHub profile: https://github.com/LadyKerr
