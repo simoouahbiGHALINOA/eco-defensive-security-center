@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-defensive-security-center",
+  "iv": "8VnjcxybtGD87_ZN",
+  "authTag": "7klGXgRad4dT0oRpwsifoQ",
+  "ciphertext": "Lep1phpE8KE_cdUnG83PTUzHbDPBCdBXhglcXbvF17VDt4O_q1vRoAFlV-GELRcRboT5jkc0V36_yOPUTkrlyhhn7GVLJpC9ctNvxV3-zD3bdwYTUawD8MlukiZl05VH8FsEi6DvSKfwR0d_e73B_iF2VcrB3DQU5iFeyoy3hVk7JK3Q-n-xZGLnVVYTLpYnQyc0ANER93fYLHiUtvtTmVbzjTZW4oaaeGdR07SSdqmN0C1oL4udoiBf1ncDw2RcbRTCxgpxVgxuobj8JR6lvhKiipF-DbY96U6_dmF-fEouF4V4IFxJWBb69e5-f5f7sY3Ru2_pjHulF2mp4nBdbSV9fPVZS5CWlufKs-11sBh2NaK4g2eUboLfTw6QTttFgvBuKXcA_ExwsSOHUmB8D7EaSD6sYqaqwJRkqdEOcWyxtLyVpFF4NmfGdJi8GV7GAD5W8S0siBghL8XFxSSCLASfxIWdPD1JBe9R3YAc-EwwxOO4Aj-AUb5C_afAbcs_GhjO8_bikpvfz6fyqXtBQw4pnCpm8kWYuemoObFyLf8shfJugZ06EYJ9X19LvKRvsJG2zNczSvgaSMblcYNV7LS5pL7nCeVBxvhsDdFV6vc0S6XrFL1dSkT9IhWKlHFgLFH0cvcmYqI_HtGtB0vnE-ToWcg-P7_0tfL1fzh55uIT1akhDNJ9fHDRlz1ZKD-GvQdKWlUT-5U85fhyq_FVwDGl9FmwsIxKks70PmhIttSpSQLHUc-Vh1z4dEz1nPJtuMEYKMvZF1ttKjFHdA",
+  "encryptedAt": "2026-12-11T06:22:59.599Z"
+}
